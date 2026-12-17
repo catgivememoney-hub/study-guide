@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dcdde1">
+  <title>Finals Practice</title>
+  <meta name="claude:search" content="A personal finals study site for five high school subjects plus AP Seminar: AP Computer Science Principles, Algebra 2, Pre-AP Biology, Spanish 2 and AP Psychology. The home page is a row of floating cards, one per subject, that you swipe left and right: the card in the middle is sharp and close, the others sit farther back and blurred; open a subject to swipe through its units the same way. Each subject has four separate tabs: Quiz (multiple-choice practice by lesson and unit plus a mock final), Learn (short explanations of hard topics with diagrams, graphs and checked links), Review (spaced-repetition flashcards, matching, typing drills and self-check practice questions) and Notes (the full review notes with tables, worked answers and pictures). Soft grey panels with black pill buttons, quiet and simple.">
+  <link rel="preload" href="fonts/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app"><p class="loading">Loading…</p></main>
+  <noscript><p style="text-align:center">This site needs JavaScript turned on.</p></noscript>
+  <!-- Each subject's content is encrypted (data/<subject>.js) and opens only with that subject's password -->
+  <script src="data/subjects.js"></script>
+  <script src="app.js"></script>
+  <script src="study.js"></script>
+  <script src="tools.js"></script>
+</body>
+</html>
